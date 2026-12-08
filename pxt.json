@@ -1,0 +1,20 @@
+{
+    "name": "guitar-chord",
+    "version": "1.1.4",
+    "description": "Guitar chord extension for micro:bit V2. Adds three joystick trigger sensitivity levels; default retains v1.1.3 ranges. All existing modes, timbres, volume and timing are retained.",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "main.ts",
+        "multitone.cpp"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "public": true,
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "tsprj"
+}
